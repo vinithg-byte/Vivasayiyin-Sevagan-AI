@@ -1,0 +1,37 @@
+.dashboard{
+    padding:100px 0;
+}
+
+.dashboard h1{
+    text-align:center;
+    margin-bottom:30px;
+}
+
+.dashboard-grid{
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:20px;
+}
+
+.card{
+    background:#fff;
+    padding:25px;
+    text-align:center;
+    border-radius:12px;
+    box-shadow:0 5px 15px rgba(0,0,0,.08);
+}
+
+.card h2{
+    color:#2E7D32;
+    margin-bottom:10px;
+}
+
+.add-btn{
+    margin-top:30px;
+    padding:12px 20px;
+    background:#2E7D32;
+    color:#fff;
+    border:none;
+    border-radius:8px;
+    cursor:pointer;
+}
